@@ -1,0 +1,13 @@
+# netlify.toml - tells Netlify how to build and serve this Vite app.
+[build]
+  command = "npm run build"   # creates the production files
+  publish = "dist"            # folder Vite outputs to
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Single-page app: send every URL to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
