@@ -5,7 +5,7 @@ Enter client details, add line items, see subtotal / tax / total update in real 
 then download the invoice as a PDF or print it.
 
 - **Live demo:** https://rushikesh-invoice-builder.netlify.app
-- **Source code:** _add your GitHub repo URL here_
+- **Source code:** https://github.com/rushikesh-io/rushikesh-invoice-builder
 
 ## Features
 
